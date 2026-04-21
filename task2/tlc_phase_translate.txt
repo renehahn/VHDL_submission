@@ -1,0 +1,13 @@
+# GTKWave translate filter for tlc_top.phase_dbg_o / tlc_core.phase_dbg_o
+# Value encoding follows tlc_phase_t declaration order in tlc_pkg.vhd.
+
+0000 PH_ALL_RED_TO_A2
+0001 PH_A2_RED_YELLOW
+0010 PH_A2_GREEN_SOLID
+0011 PH_A2_GREEN_FLASH
+0100 PH_A2_YELLOW
+0101 PH_ALL_RED_TO_A3
+0110 PH_A3_RED_YELLOW
+0111 PH_A3_GREEN_SOLID
+1000 PH_A3_GREEN_FLASH
+1001 PH_A3_YELLOW
